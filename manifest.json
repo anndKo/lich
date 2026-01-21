@@ -1,0 +1,20 @@
+{
+  "short_name": "Lịch Nhật Kí",
+  "name": "Lịch và Nhật Kí Cá Nhân",
+  "icons": [
+    {
+      "src": "/lich/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/lich/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/lich/",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff"
+}
